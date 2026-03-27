@@ -1,0 +1,25 @@
+{
+    "books": [
+        {
+            "title": "O'tgan kunlar",
+            "author": "Abdulla Qodiriy",
+            "book_id": 1,
+            "is_available": true
+        },
+        {
+            "title": "\"Yulduzli tunlar'",
+            "author": "Pirimqul Qodirov",
+            "book_id": 2,
+            "is_available": false
+        }
+    ],
+    "users": [
+        {
+            "name": "Sohiba",
+            "user_id": 1,
+            "borrowed_books": [
+                2
+            ]
+        }
+    ]
+}
